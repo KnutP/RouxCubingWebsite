@@ -1,10 +1,10 @@
-## Weekly Competition #615 
+## Weekly Competition #616 
  
 Sponsored by SpeedCubeShop
 Shop here: [speedcubeshop.com/rouxcomp](https://speedcubeshop.com/rouxcomp)
 Use code ROUX for 5% off
 
-One competitor will be selected at random to receive a $5 SCS gift card! Congrats to last week's winner by a random draw: **mason**. DM me for the prize. 
+One competitor will be selected at random to receive a $5 SCS gift card! Congrats to last week's winner by a random draw: **Swagrid**. DM me for the prize. 
  
 Check whether or not you participated this week yet at [https://bit.ly/RMSWeeklyCompSummary](https://bit.ly/RMSWeeklyCompSummary)  
  
@@ -18,28 +18,29 @@ Check whether or not you participated this week yet at [https://bit.ly/RMSWeekly
  7. The comp runs until Sunday 5pm Eastern time (more or less). Enter your times using the forms links below. 
  
 ### 3x3: [Submission Form](https://forms.gle/H5xoCWvGKnZ92fQt8) 
- 1. L B R' F L' U L2 D B' D2 R2 U2 F L2 B D2 F L2 R 
- 2. R U' D2 F L2 U2 B2 R2 F' R2 B D2 F' L U L' D2 U' B2 D2 
- 3. U' L' B U' B U2 F R' D B' D2 B' U2 R2 U2 R2 U2 B R2 B2 
- 4. R2 B D2 U2 F2 U2 B' R2 F U2 R2 U' B2 F D' U' L B2 D' F 
- 5. D F' D2 L' F2 B' U' L' R2 D' F2 B2 D' B2 U R2 U' R2 L2 F2 
+ 1. R2 U' R2 F2 D' L2 B2 U' R2 F2 B R' F U B U' B' L U2 R' 
+ 2. L D' L2 B2 U L2 U' F2 U' B2 R' U2 B' F2 L' U B' F 
+ 3. U R' F2 D F2 U2 F2 L2 U B2 U' R2 F2 B R2 B D' B R U 
+ 4. L2 F D2 U2 L2 F L2 B' L2 F U2 F2 R' F2 L D2 B' R D' R' U2 
+ 5. R2 D L2 U2 L2 U R2 U' F2 D L2 D2 B' R2 F' L' R F D2 R D' 
  
 ### OH: [Submission Form](https://forms.gle/UgRLW3K1d5KkMGfM9) 
- 1. F' U L' D B' D R2 F' D2 F2 U L2 D' B2 L2 U' B2 D' L2 F 
- 2. L U F2 U2 R' L2 U' B' L2 U2 B2 L B2 L D2 B2 R2 D2 U 
- 3. L' F2 U2 B2 R2 D F2 D' R2 D L2 R' B' U2 L2 B' L F D R2 
- 4. U2 L2 B' R2 B U2 R2 B D2 B2 D2 F R' U' F' R2 B' U' F U2 L2 
- 5. U' R2 D2 U B2 R2 U F2 L2 F D L' U R F D2 U2 L R' 
+ 1. L2 B' R' L2 U F2 D U R2 U L2 F2 L2 D F' L2 D L2 R' D L2 
+ 2. R2 B2 R' D2 R2 B2 L D' R F L' U' B' U' R F2 U2 
+ 3. F' R2 B2 L2 U R2 B2 U R2 U2 R2 B R F2 D' F' U L' D F' 
+ 4. L' D F D2 L2 F U2 R2 F L2 U2 R2 D2 R D R' F2 U2 L B' 
+ 5. R2 B2 U2 R' D2 U2 L2 F2 R' B2 R' D2 F' D L U2 F R U2 F2 L2 
  
 ### FMC: [Submission Form](https://forms.gle/1P9VUgZmA1pibwvL9) 
- 1. R' U' F R2 U' F D2 L B' D' R' U B' R2 B' U2 D2 B R2 U2 B' L2 F' U2 R' U' F 
+ 1. R' U' F R2 U' L2 D F2 D R2 U F2 L2 D2 L' F R2 D' U2 B R F' L2 R' U' F 
  
 ### 4x4: [Submission Form](https://forms.gle/bHNjncvEcPvFWBP2A) 
- 1. R' F2 R2 U2 D2 R B2 R2 L' U2 D2 F2 U' B' U2 R' L D' B2 R2 L Rw2 D' Uw2 R Uw2 L' U' F2 L U Uw2 Rw2 F' R2 Fw L F2 Uw F L Rw Uw' B Fw' Uw' 
- 2. R' F2 R' U2 L2 D2 F2 B2 D2 R' B2 R2 U F' B U F' R U2 R' U' Uw2 L U' R Rw2 U' L Uw2 Rw2 U' Fw' Uw2 R2 L2 B' Rw U' Uw' Rw' U2 L' B2 Uw' 
- 3. D' B R' B2 D2 F2 B' U2 B L2 F' B2 U F B2 D2 L U R2 Rw2 D B' Fw2 Rw2 F' B2 D2 F' U' B' L2 Rw' D2 Rw2 B R' F2 Uw2 Fw' Uw' R' L Uw2 Fw' 
- 4. R2 B2 L D2 F2 R' L' D2 R' B D' L' F U F2 B L' U2 F2 Fw2 R2 Rw2 U' F2 R Fw2 U2 L' U' Uw2 L2 U2 F' R2 Fw' U B Uw' F' R' Rw2 Fw U' F2 Uw2 
- 5. U' L' F' R2 D2 F2 R2 L2 U R2 D L2 U B R' F' U R F2 L' Fw2 R' U' Uw2 L Rw2 D Fw2 R' L' U2 Rw2 Fw R' D' Fw2 L' Fw2 U' Rw' Uw' Fw L' Rw U 
+ 1. R F2 D' B2 R2 U L2 U R2 U' F2 U2 B2 L U2 D F' L2 U2 R' B2 Fw2 R' Rw2 D Fw2 L D' R' Uw2 B2 R2 Uw2 B2 Fw' U D' B U B2 Rw' Uw' B2 D' Fw' Uw B2 
+ 2. F' U2 R' U' L2 B U2 F' B2 R F2 R L2 D2 L U2 B2 U2 L2 U Rw2 B' R2 L' Rw2 F Fw2 D2 Uw2 B2 L' F L Uw R' F' Uw F2 Rw Fw R U2 D F2 Fw' 
+ 3. D' R2 D' L B' R' F U F B2 D2 R2 F2 B' R2 U2 R2 F D2 F R Fw2 Rw2 B2 R' B Uw2 F R' Fw2 Rw2 F' B' Uw' B Fw2 U' F Uw' L' Uw' B2 Fw L2 Fw 
+ 4. R' B2 U2 F2 B2 R' B2 L2 D2 R2 U2 L F' D' F L2 B' R' B' U' R Rw2 D' Fw2 U2 L' Fw2 U B2 R Rw2 U' Uw2 L2 B L Fw D' R' B2 Rw B Fw' R2 Rw' Fw' U2 L 
+ 5. U2 D' L' F R' U2 F' L U R2 L' D2 F2 R2 U2 F2 L' D2 R' Uw2 R Fw2 D' B2 U2 Rw2 Fw2 U2 L U' Fw2 U Fw' L D' Uw2 F' B Uw B2 D' Fw Uw2 L B2 
  
 ### Winning FMC solutions from last week: 
- 1. Stone Amsbaugh, 33 moves: [SOLUTION](https://bit.ly/4fKM3mn)
+ 1. Knut, 37 moves: [SOLUTION](https://bit.ly/3YQnMpa)
+ 
